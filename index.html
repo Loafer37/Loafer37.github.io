@@ -47,8 +47,8 @@
 
   .eyebrow-row { display: flex; align-items: center; gap: 10px; margin-bottom: 24px; position: relative; z-index: 1; }
 
-  .name-dot { position: relative; display: inline-block; }
-  .pulse-ring { position: absolute; top: 50%; right: -4px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); transform: translateY(-50%); animation: pulseRing 2.2s ease-out infinite; }
+  .name-dot { position: relative; display: inline-block; color: transparent; }
+  .pulse-ring { position: absolute; top: 50%; left: 50%; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); transform: translate(-50%, -50%); animation: pulseRing 2.2s ease-out infinite; }
 
   @keyframes pulseRing {
     0% { box-shadow: 0 0 0 0 rgba(76, 141, 255, 0.5); }
@@ -212,13 +212,13 @@
   .edu-cgpa { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; font-weight: 600; color: #57C279; background: rgba(87, 194, 121, 0.12); border: 1px solid rgba(87, 194, 121, 0.3); padding: 6px 16px; border-radius: 100px; white-space: nowrap; }
   .edu-divider { height: 1px; background: var(--line); margin: 30px 0; }
   .edu-bottom { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
-  .edu-subhead { display: flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; letter-spacing: 0.08em; color: var(--accent-soft); margin-bottom: 18px; }
+  .edu-subhead { display: flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; letter-spacing: 0.08em; color: #A855F7; margin-bottom: 18px; }
   .edu-subhead svg { width: 16px; height: 16px; }
   .course-tags { display: flex; flex-wrap: wrap; gap: 10px; }
   .course-tag { font-size: 0.85rem; color: var(--ink-soft); background: var(--surface-2); border: 1px solid var(--line); padding: 9px 16px; border-radius: 10px; }
   .edu-quote { position: relative; background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 26px; text-align: center; }
   .edu-quote p { font-style: italic; color: var(--ink); font-size: 0.98rem; line-height: 1.7; margin: 6px 0 14px; }
-  .quote-author { font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; color: var(--accent-soft); }
+  .quote-author { font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; color: #A855F7; }
   .quote-mark { position: absolute; font-family: 'Space Grotesk', sans-serif; font-size: 2.4rem; color: var(--accent-soft); opacity: 0.4; line-height: 1; }
   .quote-mark-open { top: 8px; left: 16px; }
   .quote-mark-close { bottom: -4px; right: 16px; }
@@ -316,10 +316,10 @@
   <div class="exp-card reveal card-hover-lift">
     <div class="exp-top">
       <div>
-        <div class="exp-role">Software Engineering Virtual Experience</div>
+        <div class="exp-role">Software Engineer Intern</div>
         <div class="exp-company">J.P. Morgan</div>
       </div>
-      <div class="exp-dates mono">June 2025 – July 2025</div>
+      <div class="exp-dates mono">April 2025 – July 2025</div>
     </div>
     <ul>
       <li>Set up a local development environment by downloading the necessary files, tools, and dependencies.</li>
@@ -335,10 +335,10 @@
   <div class="exp-card reveal card-hover-lift" style="margin-top: 24px;">
     <div class="exp-top">
       <div>
-        <div class="exp-role">Software Engineering Virtual Experience Program</div>
+        <div class="exp-role">Software Engineer Intern</div>
         <div class="exp-company">Goldman Sachs</div>
       </div>
-      <div class="exp-dates mono">Sep 2025 – Oct 2025</div>
+      <div class="exp-dates mono">August 2025 – November 2025</div>
     </div>
     <ul>
       <li>Completed a job simulation as a Goldman Sachs governance analyst responsible for assessing IT security and suggesting improvements.</li>
@@ -545,7 +545,7 @@
     <div class="achieve-card reveal card-hover-lift">
       <div class="achieve-icon">🏦</div>
       <div>
-        <h4>Big Bank Virtual Experience Programs</h4>
+        <h4>Big Bank Experience Programs</h4>
         <p>Completed software engineering and IT governance simulations with J.P. Morgan and Goldman Sachs, covering debugging, data visualization, and security analysis.</p>
       </div>
     </div>
